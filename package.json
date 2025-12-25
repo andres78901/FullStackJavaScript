@@ -1,6 +1,26 @@
 {
   "name": "devbackend",
   "version": "1.0.0",
+  "description": "Proyecto full stack con Backend en NestJS y Frontend en React.",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run start:dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
+{
+  "name": "devbackend",
+  "version": "1.0.0",
   "description": "Proyecto Full Stack - Backend NestJS + Frontend React",
   "license": "ISC",
   "author": "",

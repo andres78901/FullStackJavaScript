@@ -49,7 +49,7 @@ Una vez que el backend esté corriendo, puedes verificar que la configuración f
 ## ⚠️ Notas Importantes
 
 1. **Puerto 587**: Usa STARTTLS para cifrado, por eso `SMTP_SECURE=false`
-2. **Usuario SMTP**: El formato es `[API_KEY]@smtp-brevo.com` donde `9e9d1b001` es tu API key
+2. **Usuario SMTP**: El formato es `[API_KEY]@smtp-brevo.com` donde `[API_KEY]` es tu API key
 3. **Contraseña SMTP**: Es la contraseña SMTP específica generada en Brevo, diferente a tu contraseña de cuenta
 
 ## 🐛 Troubleshooting

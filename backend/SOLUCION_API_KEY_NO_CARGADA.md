@@ -53,7 +53,7 @@ cat .env | grep BREVO_API_KEY
 
 Deberías ver:
 ```
-BREVO_API_KEY=YOUR_BREVO_API_KEY
+BREVO_API_KEY=your-brevo-api-key-here
 ```
 
 ### Paso 2: Verificar que dotenv esté instalado
